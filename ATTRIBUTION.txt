@@ -1,0 +1,9 @@
+Original WigglyPaint v1.6 by John Earnest (Internet Janitor), Decker runtime 1.65.
+https://internet-janitor.itch.io/wigglypaint
+Source supplied from unofficial desktop adaptation by Jessica Daniela Ocaña Falcón:
+https://github.com/jdanifalcon/WigglyPaint-Desktop
+Desktop repository MIT notice retained in LICENSE.txt. Upstream licensing must be verified before public redistribution.
+This experimental PWA is unofficial and not endorsed by the original author.
+Original HTML SHA-256: d2ea1bcbac265b0b9e351eb4dbd15ea07c04c665ab4a423753ed3ec0ad8432fd
+Embedded Lil and runtime script bodies are byte-identical to supplied source. Only HTML head, document framing and external itch.io script removal changed.
+Upstream declared licenses: WigglyPaint code MIT, assets CC0 (official itch.io listing); Decker MIT (https://github.com/JohnEarnest/Decker). Obtain exact upstream copyright notices before public publication.
