@@ -8,3 +8,6 @@ Favourite labels moved down three logical pixels. Native visual colour input exp
 
 ## Task 15 — beta.2
 Five user-reported UI changes implemented; automated checks pass, device acceptance pending. Additional new brush algorithms deferred; existing 27 shapes now directly selectable. Next: device feedback before further changes.
+
+## Task 15 follow-up — beta.2.1
+Blank favourite labels, favourites moved down, original mirror button outline reused for larger HEX lettering, native picker merged into unchanged rectangular swatch, thicker borders and separate palette panel. Automated tests passed; actual device acceptance pending. No new brush algorithms added.

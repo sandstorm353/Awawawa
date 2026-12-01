@@ -1,7 +1,12 @@
-# Device acceptance checklist
-Back up unfinished artwork. Upload root-level files to existing repository; commit; verify deployment; close old windows and reopen online. Confirm title 0.3-beta.2-PWA.
-1. Assign different FAV colours, open each top menu, close it, open a standard dialog; ensure labels/tips persist where not covered and selected colours still draw.
-2. Inspect FAV 1–3 lettering and HEX button alignment at normal scale.
-3. Tap central marker shape rectangle, verify all 27 previews, select several, confirm preview and actual stamp change. Try arrows afterward and repeat for eraser; marker size must stay independent.
-4. Open HEX; verify native keyboard, bare HEX, spectrum picker, favourites, recent colours, named palettes and readability.
-5. Draw with several custom colours; confirm earlier strokes unchanged and export GIF; verify 710x522 and exact colours. Test offline after successful online launch.
+# Update and acceptance checks
+
+Back up unfinished artwork. Extract the ZIP, upload the root-level files to the existing GitHub repository, commit to main, wait for the Pages deployment to succeed, close open app windows and reopen online. Browser title: 0.3-beta.2.1-PWA. Existing local colour preferences and document palette schema are retained.
+
+- Favourite markers have no lettering; all three are lower and still selectable. Test with the top menu open and with transparency mask enabled.
+- HEX button has the original mirror-button outline, larger text, and unchanged colour indicator.
+- Open HEX and tap the rectangular colour swatch. Native picker opens; changing its colour updates HEX. No separate spectrum button/rainbow border.
+- Verify thicker panel borders; named palette controls are in the separate right panel on wide screens and below on narrow screens. Check save, add, select and delete.
+- Verify bare HEX, favourites and ten recent colours, keyboard, 27 shape selector and original brushes.
+- Export a 710×522 animated GIF with several custom colours, and test offline after an online launch.
+
+If the old version persists, close all app instances and reopen online after deployment. Avoid clearing site data unless you have backed up local palettes.
