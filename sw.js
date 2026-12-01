@@ -1,10 +1,10 @@
 // Scope-specific cache; bump VERSION for every release.
-const VERSION = '03b-1';
+const VERSION = '05-2';
 const PREFIX = 'wigglypaint-' + self.registration.scope + '-';
 const CACHE = PREFIX + VERSION;
 const FILES = ['./', './index.html', './manifest.webmanifest', './pwa.js', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(url => new Request(url, {cache: 'reload'})))));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
