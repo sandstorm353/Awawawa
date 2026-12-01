@@ -1,14 +1,18 @@
-# Update to 0.3-alpha.3-PWA
-1. Save or back up any current drawings before updating. Keep the prior ZIP.
+# Update to 0.3-beta.1-PWA
+1. Export and/or save editable backups before updating. Keep the working alpha.3 ZIP.
 2. Extract this ZIP in Files. Open the existing GitHub repository, main branch, Code > Add file > Upload files. Upload all 13 root-level files into the repository root; tests/ is optional developer tooling. Commit changes.
-3. Check GitHub Actions for successful Pages deployment. Close all WigglyPaint windows and reopen online. Browser title: 0.3-alpha.3-PWA; title card: v1.6 / 0.3a3; cache: 13d-0-3-alpha-3. If necessary close/reopen again once the worker installs. Do not clear site data with unsaved drawings.
-4. Test with disposable artwork first.
+3. Wait for successful GitHub Pages deployment in Actions. Close all WigglyPaint windows and reopen online; close/reopen again if the new worker is waiting. Browser title: 0.3-beta.1-PWA; title card: v1.6 / 0.3b1; cache: 14-0-3-beta-1. Do not clear site data if it contains important artwork or palettes.
+4. Test with disposable artwork.
 
 ## iPad acceptance
-- Select 638BC4, E8A6C0, 67B9A2 without #; draw each separately; earlier marks retain colour.
-- Reuse a recent swatch; draw black lineart and colour over it; lineart remains.
-- Tap Export and save GIF; no old custom-colour warning. Check GIF in Files: 710 × 522 if uncropped, animated, colours match the drawing.
-- Toggle Transparency Mask in Options and export again: blank background should be transparent with mask on, background colour with mask off. Custom white remains opaque.
-- Crop, export and verify dimensions. Undo/erase/mirror retain behaviour. Export an original-colour-only drawing.
-- Save a .deck, reopen it and export again; old compatible custom-colour decks should also export.
-- Close/reopen online then test drawing and export in airplane mode. Recent colours should survive restart (browser storage permitting).
+- Original layout, brushes, touch and Apple Pencil continue working; canvas is sharp.
+- Right-hand coloured markers read F1, F2, F3 and show their default or assigned colours.
+- Open HEX: visual colour picker opens; bare six-digit HEX and optional # both work.
+- Select E8A6C0, assign F1, close the dialog, tap F1 and draw pink.
+- Reassign F1 to 638BC4, close, tap F1 and draw blue; pink stays unchanged.
+- Assign F2 to 67B9A2 and F3 to A294D7; draw with all three.
+- Marker tips and active colour indicator match their assigned/selected colours.
+- Ten recent swatches remain functional. Pick an old swatch and verify earlier strokes stay intact.
+- Enter a palette name, save favourites + recent; add another selected HEX, reopen and reuse a saved swatch. Delete a disposable palette without changing artwork.
+- Close/reopen, then verify favourites and named palettes remain. Repeat offline.
+- Export a 710 × 522 animated GIF with favourite and ordinary colours; check exact colours and transparency. Test crop, undo, eraser, mirror and .deck save/reopen.

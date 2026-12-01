@@ -1,5 +1,5 @@
 // Scope-specific cache; bump VERSION for every release.
-const VERSION = '13d-0-3-alpha-3';
+const VERSION = '14-0-3-beta-1';
 const PREFIX = 'wigglypaint-' + self.registration.scope + '-';
 const CACHE = PREFIX + VERSION;
 const FILES = ['./', './index.html', './manifest.webmanifest', './pwa.js', './icon-180.png', './icon-192.png', './icon-512.png'];
