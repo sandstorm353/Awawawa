@@ -1,6 +1,7 @@
-# WigglyPaint 0.3-beta.2.1-PWA (Task 15 follow-up)
-Unofficial adaptation. Based on beta.2. Upload the root-level files to the existing GitHub Pages repository (not the ZIP); tests are optional developer tooling. See UPDATE.md for acceptance checks and TECHNICAL.md for changes. Preserve backups of editable drawings before deploying.
+# WigglyPaint iPad (unofficial) — 0.3-beta.3-PWA
 
-710 × 522 three-frame drawing, 207 independent custom colours, GIF export, ten recent colours, favourites and 27-shape selector remain supported. The colour swatch in the HEX dialog opens the browser's native picker. Palettes are in a second panel, which stacks on narrow displays. Native colour-picker interaction and actual layout on iPad/desktop need verification.
+Task 16 adds an original/high-resolution selector, ten-action undo and a mirror-sized HEX button with the user's own pixel-art lettering. Baseline: tested source archive WigglyPaint_Task15_Followup_0.3-beta.2.1-PWA.zip. Prior releases are not modified.
 
-Developer tests: `node tests/run.cjs` and `python tests/verify_gif.py` (Node 22+ and Pillow). These run the embedded runtime with mocked DOM/canvas APIs; they do not simulate real browser keyboard or colour-picker UI.
+Deploy the root-level files to the existing GitHub Pages repository. See UPDATE.md for deployment and acceptance tests, TECHNICAL.md for implementation details, ROADMAP.md for project status. The tests/ folder is optional development tooling (not required on GitHub Pages). Retain the supplied licence and attribution files. Upstream notice verification remains pending.
+
+The PWA runs offline after caching. Export important work before changing resolution or updating. There is no autosave or redo yet.

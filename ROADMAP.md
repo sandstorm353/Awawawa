@@ -11,3 +11,6 @@ Five user-reported UI changes implemented; automated checks pass, device accepta
 
 ## Task 15 follow-up — beta.2.1
 Blank favourite labels, favourites moved down, original mirror button outline reused for larger HEX lettering, native picker merged into unchanged rectangular swatch, thicker borders and separate palette panel. Automated tests passed; actual device acceptance pending. No new brush algorithms added.
+
+## Task 16 — beta.3
+Native blocky Resolution menu with 355×261 and 710×522 choices; switching creates blank canvas without changing UI proportions. Ten-action undo, same OOPS! button. HEX control matches mirror dimensions and uses the user's 24×15 custom lettering. Existing 207 colours and GIF export retained. Automated tests passed; device acceptance pending. Animation-speed control and new brush algorithms remain deferred. Remaining file management, autosave, gallery and release tasks pending.
