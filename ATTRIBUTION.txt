@@ -5,5 +5,5 @@ https://github.com/jdanifalcon/WigglyPaint-Desktop
 Desktop repository MIT notice retained in LICENSE.txt. Upstream licensing must be verified before public redistribution.
 This experimental PWA is unofficial and not endorsed by the original author.
 Original HTML SHA-256: d2ea1bcbac265b0b9e351eb4dbd15ea07c04c665ab4a423753ed3ec0ad8432fd
-Embedded Lil and runtime script bodies are byte-identical to supplied source. Only HTML head, document framing and external itch.io script removal changed.
+The 0.1-PWA baseline preserved the supplied embedded Lil and runtime script bodies. Versions 0.2 and 0.2.1 modify selected application scripts and display/runtime integration for high-resolution drawing and iPad rendering. Original card artwork restored in 0.2.1; original brush definitions, palette and GIF encoder retained.
 Upstream declared licenses: WigglyPaint code MIT, assets CC0 (official itch.io listing); Decker MIT (https://github.com/JohnEarnest/Decker). Obtain exact upstream copyright notices before public publication.

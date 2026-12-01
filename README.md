@@ -1,19 +1,14 @@
-# WigglyPaint iPad — unofficial PWA prototype 0.1-pwa (Task 03B)
+# WigglyPaint 0.2.1-PWA — Task 05 Fix 01
 
-## Deploy from iPad
-1. Extract the ZIP in Files. Open https://github.com/new in Safari, sign in, create a public repository named `wigglypaint-ipad-test` (initialize with a README if necessary). GitHub Pages on a free account is public; do not upload private drawings or secrets.
-2. In the repository choose Add file > Upload files. Select all extracted files individually (not the ZIP and not the enclosing folder). Commit to main. Check that index.html, sw.js, pwa.js, manifest.webmanifest and all three PNG icons are at the repository root. Include attribution and license files. No build or npm needed.
-3. Settings > Pages > Build and deployment > Source: Deploy from a branch > main > / (root) > Save. If settings are hard to find on iPad, use Safari's Request Desktop Website option.
-4. Open the published HTTPS URL shown by Pages (typically https://YOUR-USERNAME.github.io/wigglypaint-ipad-test/). Publication may take several minutes; check Actions/Pages if it fails.
-5. In Safari, use Share > View More if needed > Add to Home Screen > enable Open as Web App > Add. Launch from the new icon while connected. Allow the initial page to load, then close/reopen online once before testing airplane mode. The service worker caches all app files during installation. A first online launch from the Home Screen matters because its storage can be separate from Safari.
-6. Test drawing and GIF export, then enable airplane mode and close/reopen the app. If offline launch fails, reconnect, reopen the Home Screen app, and retry. Browser storage can be evicted; offline availability is not guaranteed permanently. Save important drawings manually; this release has no autosave.
+Unofficial iPad web app based on the user-tested 0.2-PWA archive and the original 0.1-PWA artwork. No Swift Playgrounds, build tools or server are required. The default canvas is 710 × 522 indexed pixels with three independent animation frames. Original brush definitions, palette, 100 ms GIF frame delay and animation mechanism remain in place. The interface uses the original 512 × 342 logical grid; a separate high-resolution canvas is composited into the original drawing area using nearest-neighbor rendering and a device-pixel-ratio-aware display backing store. This is a test candidate, not an accepted iPad release.
 
-Official instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site and https://support.apple.com/guide/ipad/ipad8f1f7a29/ipados
+## Existing GitHub Pages installation
+Read UPDATE.md for upgrade and testing instructions. Save any unfinished drawings first; autosave is not yet implemented. Upload all 12 extracted files to the root of your existing repository and commit to main. Check the Pages deployment in Actions. Open the site and Home Screen app online, close all instances, then reopen. The browser tab should say WigglyPaint · 0.2.1-PWA; the title card says v1.6 / 0.2.1. Export an uncropped GIF to confirm 710 × 522 pixels.
 
-## Scope and testing
-Embedded Lil and JavaScript engine are unchanged from uploaded WigglyPaint v1.6 / Decker 1.65. Added document head, manifest, app icons and service worker; removed itch.io helper script. Original 355 x 261 drawable area remains for this baseline. New icon and unofficial name are provisional. No pressure sensitivity planned. 710 x 522 resolution and expanded independent HEX colours are future tasks. No analytics, accounts, remote assets or server API added. External links inside original app still require internet. Original export behaviour remains unchanged and may need iPad-specific improvements.
+## New installation, if necessary
+Create a repository on GitHub (public for free Pages hosting), upload all files at its root, and enable Settings → Pages → Deploy from a branch → main → / (root). Open the resulting HTTPS site in Safari; Share → Add to Home Screen → Open as Web App → Add. Launch online once, close/reopen online, then test in airplane mode. No new repository is needed for an update. Offline cache storage may be evicted by iPadOS. Save important work manually.
 
-Validation: exact comparison of embedded scripts passed; JavaScript syntax checked; manifest JSON and cache file inventory checked. Local Chromium navigation was blocked by environment policy, so runtime and offline tests remain pending on iPad. GitHub Pages deployment not performed. Attribution and desktop MIT notice included; upstream code MIT and assets CC0 are declared on the original project page, but exact upstream copyright notice should be obtained and included before publicly publishing. See ATTRIBUTION.txt. Do not present this as official or charge for the original application.
+Official deployment reference: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-## Future updates
-Replace root files with next release and commit. Increment VERSION in sw.js for each deployment; close all app windows to allow waiting worker to activate, then reopen online. Do not clear browser data without exporting drawings first.
+## Attribution and limitations
+See ATTRIBUTION.txt and LICENSE.txt. Existing upstream exact copyright notice verification remains pending. Browser navigation is blocked in the development environment; the runtime was exercised with mocked DOM/canvas APIs in Node, not actual Safari. See UPDATE.md for precise checks and remaining tests. No analytics, accounts, remote assets, pressure sensitivity or expanded marker colours have been added.
