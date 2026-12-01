@@ -1,11 +1,11 @@
 # WigglyPaint iPad roadmap
-- 01 source acquired; 02 technical analysis completed.
-- 03 native Swift prototype deferred due to Swift Playgrounds prewarm error.
-- 03B/04 PWA 0.1 confirmed by all eight iPad acceptance tests, including finger, Pencil, GIF export and offline launch.
-- 05 version 0.2: 710 × 522 GIF confirmed by supplied user export; interface and screen-rendering defects reported.
-- 05 Fix 01 (0.2.1-PWA): original UI proportions and artwork restored; high-resolution canvas separated from logical interface; DPR-aware nearest-neighbor display. Mocked runtime checks passed; iPad acceptance pending.
-- 06 touch and interface refinement; 07 ordinary Apple Pencil support (baseline confirmed; pressure sensitivity explicitly not required); 08 performance.
-- 09 web file integration (native bridge deferred); 10 GIF/PNG export improvements; 11 editable project saving/opening; 12 autosave.
-- 13 more independent simultaneous colours (proposed minimum 16, subject to engine audit), retain existing strokes when selecting new colour, preserve lineart layering.
-- 14 HEX #RRGGBB input and locally saved palettes; 15 brushes; 16 configurable canvas and animation.
-- 17 gallery; 18 interface; 19 testing; 20 release preparation.
+- 01 source acquisition; 02 technical analysis: complete.
+- 03 native Swift deferred (Swift Playgrounds runtime issue); 03B/04 offline PWA passed all eight iPad tests.
+- 05 Fix 01: 0.2.1-PWA accepted, all 12 iPad tests passed; stable baseline. 710 × 522 canvas, original 512 × 342 logical UI, Retina rendering.
+- 06/07 baseline touch and Apple Pencil support accepted; pressure sensitivity not required. 08 performance as needed.
+- 13A colour engine investigation complete; revised target 207 additional dynamic #RRGGBB colours (48–254).
+- 13B 0.3-alpha.1: document-owned allocation and metadata serialization implemented; executable mocked runtime tests passed.
+- 13C 0.3-alpha.2: 207 custom markers, RGB rendering in logical and Retina paths, temporary HEX button, import validation and original-feature regression tests passed in mocked runtime. Awaiting iPad acceptance; stable installation remains 0.2.1 until confirmed.
+- 13D next: explicit full-colour GIF palette mapping and export; verify every decoded colour, transparency, delays, looping and editable project compatibility; iPad testing.
+- 14: permanent full-spectrum HEX picker, swatches, recent colours, reusable palettes.
+- 15 brushes; 16 canvas/animation settings; 09–12 file management/autosave; 17–20 gallery, polish, release. Upstream exact notices pending.

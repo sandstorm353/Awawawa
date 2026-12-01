@@ -1,14 +1,17 @@
-# WigglyPaint 0.2.1-PWA — Task 05 Fix 01
+# WigglyPaint 0.3-alpha.2-PWA — Task 13C
 
-Unofficial iPad web app based on the user-tested 0.2-PWA archive and the original 0.1-PWA artwork. No Swift Playgrounds, build tools or server are required. The default canvas is 710 × 522 indexed pixels with three independent animation frames. Original brush definitions, palette, 100 ms GIF frame delay and animation mechanism remain in place. The interface uses the original 512 × 342 logical grid; a separate high-resolution canvas is composited into the original drawing area using nearest-neighbor rendering and a device-pixel-ratio-aware display backing store. This is a test candidate, not an accepted iPad release.
+Unofficial development build based on `WigglyPaint_Task13B_0.3-alpha.1-PWA.zip`. Integrates all 207 additional document-owned HEX colour identifiers (48–254) with the original markers and both rendering pipelines. The accepted 0.2.1 canvas (710 × 522, three animation buffers) and 512 × 342 logical interface are retained. The only new visible control is a temporary **HEX** button beside the mirror buttons beneath the canvas.
 
-## Existing GitHub Pages installation
-Read UPDATE.md for upgrade and testing instructions. Save any unfinished drawings first; autosave is not yet implemented. Upload all 12 extracted files to the root of your existing repository and commit to main. Check the Pages deployment in Actions. Open the site and Home Screen app online, close all instances, then reopen. The browser tab should say WigglyPaint · 0.2.1-PWA; the title card says v1.6 / 0.2.1. Export an uncropped GIF to confirm 710 × 522 pixels.
+## Use the new colours
+1. Open a drawing and tap **HEX**. Enter a six-digit `#RRGGBB` value, e.g. `#638BC4`, and confirm. Leave the input empty to cancel. The existing Decker input dialog/keyboard is used.
+2. Draw with the selected custom marker. Select another HEX to allocate a different colour, or enter the same HEX to reuse it. Previous strokes retain their colours. Select an original brush or marker normally to switch back. Marker size, mirroring, undo and eraser still use the original controls.
+3. **Do not rely on GIF export for custom artwork in this alpha.** The app's Export button rejects custom-colour drawings with an explanatory warning until Task 13D; original-colour-only artwork can still be exported. Save custom work via File → Save As as an editable `.deck` (test this on iPad first). Keep backups. Do not clear browser data with unsaved work.
+4. Capacity is 207 unique custom colours per document lifetime; IDs are not reclaimed even when strokes are erased. No new custom-colour swatch gallery or recent-colour list is included yet.
 
-## New installation, if necessary
-Create a repository on GitHub (public for free Pages hosting), upload all files at its root, and enable Settings → Pages → Deploy from a branch → main → / (root). Open the resulting HTTPS site in Safari; Share → Add to Home Screen → Open as Web App → Add. Launch online once, close/reopen online, then test in airplane mode. No new repository is needed for an update. Offline cache storage may be evicted by iPadOS. Save important work manually.
+## Deploy and test
+Read UPDATE.md. Use a separate test repository if preserving the current stable installation matters. Upload the root-level application files; `tests/` is developer-only. This is an alpha, not yet accepted on iPad. No new external dependencies. Offline operation requires a successful initial online cache install. No autosave.
 
-Official deployment reference: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+## Reproducible tests
+Run `node tests/run.cjs` from this folder with Node.js 22+. No npm packages needed. See `tests/RESULTS.txt` and TECHNICAL.md. These tests execute the actual Decker runtime and Lil interpreter in a mocked DOM/canvas environment, not WebKit or a real iPad. The test verifies raw rendered RGB values, not the physical display.
 
-## Attribution and limitations
-See ATTRIBUTION.txt and LICENSE.txt. Existing upstream exact copyright notice verification remains pending. Browser navigation is blocked in the development environment; the runtime was exercised with mocked DOM/canvas APIs in Node, not actual Safari. See UPDATE.md for precise checks and remaining tests. No analytics, accounts, remote assets, pressure sensitivity or expanded marker colours have been added.
+See LICENSE.txt and ATTRIBUTION.txt. Upstream exact copyright notices still need verification before public redistribution.
